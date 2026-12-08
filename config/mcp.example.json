@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "sv6301a": {
+      "command": "C:\\path\\to\\SYSJOINT-VNA-Inspector-MCP\\.venv\\Scripts\\python.exe",
+      "args": ["-m", "sv6301a_mcp"],
+      "env": { "SV_PORT": "auto" }
+    }
+  }
+}
