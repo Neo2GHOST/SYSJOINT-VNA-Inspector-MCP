@@ -1,6 +1,10 @@
 # SYSJOINT VNA Inspector MCP — AI control of SYSJOINT SV-series handheld vector network analyzers
 
-> 📷 *A photo of the instrument will be added here.*
+<p align="center">
+  <img src="docs/images/sysjoint-sv6301a.jpg" alt="SYSJOINT SV6301A handheld vector network analyzer (1 MHz – 6.3 GHz)" width="720">
+</p>
+
+<p align="center"><sub>SYSJOINT SV6301A handheld vector network analyzer (1 MHz – 6.3 GHz) — the instrument this server was developed and tested on. Photo: Neo2GHOST.</sub></p>
 
 **VNA Inspector** is a [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server that lets an AI
 assistant measure with a **SYSJOINT SV6301A** handheld vector network analyzer (1 MHz – 6.3 GHz, 101–1001 points) over
